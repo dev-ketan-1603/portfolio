@@ -12,7 +12,11 @@ export type TagVariant =
   | "kubernetes"
   | "postgresql"
   | "ogl"
-  | "glsl";
+  | "glsl"
+  | "cpp"
+  | "python"
+  | "ai"
+  | "llm";
 
 export const tagLabels = {
   three: "Three.js",
@@ -29,4 +33,8 @@ export const tagLabels = {
   postgresql: "PostgreSQL",
   ogl: "OGL.js",
   glsl: "GLSL",
+  cpp: "C++",
+  python: "Python",
+  ai: "AI / ML",
+  llm: "LLM",
 } as const satisfies Record<TagVariant, string>;

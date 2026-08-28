@@ -107,19 +107,19 @@ const handleTimelineCreated = (timeline: gsap.core.Timeline, delay: number) => {
 };
 
 const SERVICES_EN = [
-  { name: "Three.js & WebGL" },
-  { name: "Node.js & WebSockets" },
-  { name: "React & Vue" },
-  { name: "Kubernetes & Redis" },
-  { name: "Real-time Multiplayer" },
+  { name: "C++ & Data Structures" },
+  { name: "Python & AI/ML" },
+  { name: "React & JavaScript" },
+  { name: "Local LLMs & AI Apps" },
+  { name: "Full-Stack Development" },
 ] as const satisfies { name: string }[];
 
 const SERVICES_DE = [
-  { name: "Three.js & WebGL" },
-  { name: "Node.js & WebSockets" },
-  { name: "React & Vue" },
-  { name: "Kubernetes & Redis" },
-  { name: "Echtzeit-Mehrspieler" },
+  { name: "C++ & Datenstrukturen" },
+  { name: "Python & KI/ML" },
+  { name: "React & JavaScript" },
+  { name: "Lokale LLMs & KI-Apps" },
+  { name: "Full-Stack-Entwicklung" },
 ] as const satisfies { name: string }[];
 
 const services = computed(() => {
